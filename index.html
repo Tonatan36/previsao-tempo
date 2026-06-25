@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Previsão do Tempo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🌤️ Previsão do Tempo</h1>
+        <div class="input-area">
+            <input type="text" id="inputCidade" placeholder="Digite uma cidade..." />
+            <button id="btnBuscar">Buscar</button>
+        </div>
+        <div id="resultado" class="oculto">
+            <div class="cidade-info">
+                <h2 id="nomeCidade"></h2>
+                <p id="pais"></p>
+            </div>
+            <div class="temperatura">
+                <span id="icone"></span>
+                <h3 id="temp"></h3>
+            </div>
+            <p id="descricao"></p>
+            <div class="detalhes">
+                <div>
+                    <span>💧 Umidade</span>
+                    <strong id="umidade"></strong>
+                </div>
+                <div>
+                    <span>💨 Vento</span>
+                    <strong id="vento"></strong>
+                </div>
+                <div>
+                    <span>🌡️ Sensação</span>
+                    <strong id="sensacao"></strong>
+                </div>
+            </div>
+        </div>
+        <p id="erro" class="oculto">❌ Cidade não encontrada. Tente novamente.</p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

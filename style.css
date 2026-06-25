@@ -1,0 +1,126 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0d0d0d;
+    color: #fff;
+    font-family: 'Segoe UI', sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+    min-height: 100vh;
+}
+
+.container {
+    width: 100%;
+    max-width: 500px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 2rem;
+    color: #00ffff;
+    text-shadow: 0 0 10px #00ffff;
+    margin-bottom: 30px;
+}
+
+.input-area {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input {
+    flex: 1;
+    padding: 12px;
+    background: #1a1a2e;
+    border: 2px solid #00ffff;
+    border-radius: 8px;
+    color: #fff;
+    font-size: 1rem;
+    outline: none;
+}
+
+input::placeholder { color: #555; }
+
+button {
+    padding: 12px 20px;
+    background: transparent;
+    border: 2px solid #00ffff;
+    color: #00ffff;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: all 0.3s;
+}
+
+button:hover {
+    background: #00ffff;
+    color: #0d0d0d;
+    box-shadow: 0 0 15px #00ffff;
+}
+
+#resultado {
+    background: #1a1a2e;
+    border: 2px solid #00ffff;
+    border-radius: 12px;
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 0 20px rgba(0,255,255,0.2);
+}
+
+.cidade-info h2 {
+    font-size: 1.8rem;
+    color: #00ffff;
+    text-shadow: 0 0 10px #00ffff;
+}
+
+.cidade-info p { color: #aaa; margin-bottom: 15px; }
+
+.temperatura {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin: 15px 0;
+}
+
+.temperatura h3 { font-size: 3rem; }
+
+#icone { font-size: 3rem; }
+
+#descricao {
+    color: #aaa;
+    text-transform: capitalize;
+    margin-bottom: 20px;
+    font-size: 1.1rem;
+}
+
+.detalhes {
+    display: flex;
+    justify-content: space-around;
+    border-top: 1px solid #333;
+    padding-top: 15px;
+}
+
+.detalhes div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+.detalhes span { color: #aaa; font-size: 0.85rem; }
+.detalhes strong { color: #00ffff; font-size: 1.1rem; }
+
+#erro {
+    text-align: center;
+    color: #ff4444;
+    font-size: 1rem;
+    margin-top: 15px;
+}
+
+.oculto { display: none; }
